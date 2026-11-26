@@ -69,7 +69,7 @@ Not all modes from $E_8$ pass through the crystalline $\tilde{E}_8$ Higgs lattic
 * **Why $H_4$ Bypasses Mass:** By the crystallographic restriction theorem, 5-fold symmetry ($\phi$) cannot tile space periodically. Bypassing $\tilde{E}_8$ directly into $H_4$ (the 600-cell) avoids Zero-Seat lattice locking, allowing massless golden-ratio scaling ($\phi^k$) to propagate freely.
 * **Why 3D Projection of $H_4$ Yields $K < 0$:** Projecting 4D $H_4$ icosahedral symmetry ($H_3$) into 3D space produces angular deficits (gaps when packing dodecahedra/icosahedra) and exponential volume growth ($\sim \phi^r$), while the double icosahedral group $2I \subset SU(2)$ projects onto $PSL(2, \mathbb{C})$, the isometry group of 3D hyperbolic space $\mathbb{H}^3$ ($K < 0$).
 
-* **結晶ルートと $H_4$ バイパスルートの二分構造：** 結晶学の制限により、5回対称（黄金比 $\phi$ ）を持つ $E_8 \to H_4$ ルートは空間を周期的に敷き詰める格子を作れないため、$\tilde{E}_8$（ヒッグス場）の格子ロックをすり抜けて質量ゼロのまま通過します。さらに $H_4$（正600胞体）の二十面体対称性を3次元空間へ射影すると、多面体充填の負の過剰角（隙間）と $\phi^k$ の指数関数的拡大、および双曲空間 $\mathbb{H}^3$ の等長変換群 $PSL(2, \mathbb{C})$ への射影によって、**負曲率（ $K < 0$ ）の開いた膨張宇宙**を展開します。
+* **結晶ルートと $H_4$ バイパスルートの二分構造：** 結晶学の制限により、5回対称（黄金比 $\phi$ ）を持つ $E_8 \to H_4$ ルートは空間を周期的に敷き詰める格子を作れないため、 $\tilde{E}_8$ （ヒッグス場）の格子ロックをすり抜けて質量ゼロのまま通過します。さらに $H_4$（正600胞体）の二十面体対称性を3次元空間へ射影すると、多面体充填の負の過剰角（隙間）と $\phi^k$ の指数関数的拡大、および双曲空間 $\mathbb{H}^3$ の等長変換群 $PSL(2, \mathbb{C})$ への射影によって、**負曲率（ $K < 0$ ）の開いた膨張宇宙**を展開します。
 
 ---
 
