@@ -25,7 +25,7 @@ The validity of this framework is evaluated solely by its discrete algebraic con
   （**階層間同型性：** 次元の再スケーリングを介さない、異なる物理・情報階層間での自己相似的な構造対応）
 
 # Affine-E8-Higgs-Lattice-Model
-A metric-free, propagator-free discrete-algebraic model formulating the Higgs field as the flat affine lattice ~E8 (K=0), the Higgs boson as an excited E8 unit, mass as principal-ideal lattice locking, gravity as graviton-free orthogonal projection (P1+P2=1), and cosmic expansion as the non-crystallographic H4 bypass (K&lt;0).
+A metric-free, propagator-free discrete-algebraic model formulating the Higgs field as the flat affine lattice $` \tilde{E}_8 `$ (K=0), the Higgs boson as an excited E8 unit, mass as principal-ideal lattice locking, gravity as graviton-free orthogonal projection (P1+P2=1), and cosmic expansion as the non-crystallographic H4 bypass (K&lt;0).
 # Affine-E8-Higgs-Lattice-Model
 (アフィン $`\tilde{E}_8 `$ ヒッグス場・ $` E_8 `$ 粒子・重力子および伝達子不要論・ $` H_4`$ 負曲率バイパスの統一数理モデル)
 
@@ -51,11 +51,12 @@ A metric-free, propagator-free discrete-algebraic model formulating the Higgs fi
 
 In conventional field theory, mass is introduced via an ad-hoc potential curve. Here, inertial mass emerges directly from discrete lattice quantization:
 
-* $`\tilde{E}_8 `$ **as the Reference Grid ( $` K = 0 `$ ):** Extending finite $` E_8 `$ ($` K > 0`$) by an affine node drops the minimum Gram eigenvalue to zero, generating an infinite, stationary 8D periodic reference grid across space.
-* **Principal Ideals (Zero-Seats) & Lattice Locking: ** When rotating $`C_n `$ phase states undergo orthogonal projection ($` P_1 + P_2 = 1 `$), their fractional fluctuations ($` P_2 `$) are pruned and rounded onto the nearest lattice points of $` \tilde{E}_8 `$ ($` P_1`$). Each locked lattice point acts as an immovable anchor—a**Zero-Seat ** generating a closed**Principal Ideal**.
-* **Origin of Inertial Mass: ** Once a state is locked onto a Zero-Seat of the $`\tilde{E}_8`$ grid (**Higgs Lock **), advancing to adjacent frames incurs an irreducible discrete rounding cost. This lattice-transition resistance is precisely what 3D observers measure as** inertial mass**.
+* * **$\tilde{E}_8$ as the Reference Grid ($K = 0$):** Extending finite $E_8$ ($K > 0$) by an affine node drops the minimum Gram eigenvalue to zero, generating an infinite, stationary 8D periodic reference grid across space.
 
-* **ヒッグスロックと質量の正体： ** アフィン拡張された $`\tilde{E}_8 `$ （ $` K = 0 `$ ）は空間全体を貫く動かない基準結晶グリッド（真空の基準面）を形成します。回転する $` C_n `$ 位相状態が直交射影 ( $` P_1 + P_2 = 1 `$ ) を受けると、最も近い $` \tilde{E}_8 `$ の格子点へと丸め込まれ、動かない固定アンカーである**ゼロ席（単項イデアルの中心） ** にロックされます（**ヒッグスロック **）。この基準格子 $` \tilde{E}_8`$ に対するフレーム遷移の丸め込みコスト（動きにくさ）こそが** 慣性質量**です。
+* * **Principal Ideals (Zero-Seats) & Lattice Locking:** When rotating $C_n$ phase states undergo orthogonal projection ($P_1 + P_2 = 1$), their fractional fluctuations ($P_2$) are pruned and rounded onto the nearest lattice points of $\tilde{E}_8$ ($P_1$). Each locked lattice point acts as an immovable anchor—a **Zero-Seat** generating a closed **Principal Ideal**.
+*  * **Origin of Inertial Mass:** Once a state is locked onto a Zero-Seat of the $\tilde{E}_8$ grid (**Higgs Lock**), advancing to adjacent frames incurs an irreducible discrete rounding cost. This lattice-transition resistance is precisely what 3D observers measure as **inertial mass**.
+
+* * **ヒッグスロックと質量の正体:** アフィン拡張された $\tilde{E}_8$ ($K = 0$) は空間全体を貫く動かない基準結晶グリッド（真空の基準面）を形成します。回転する $C_n$ 位相状態が直交射影 ($P_1 + P_2 = 1$) を受けると、最も近い $\tilde{E}_8$ の格子点へと丸め込まれ、動かない固定アンカーである **ゼロ席（単項イデアルの中心）** にロックされます（ヒッグスロック）。この基準格子 $\tilde{E}_8$ に対するフレーム遷移の丸め込みコスト（動きにくさ）こそが慣性質量です。
 
 ---
 
@@ -68,18 +69,18 @@ Why is maximum collision energy required to observe a Higgs boson, and why does 
 2. **Established Coxeter Folding Driven by Orthogonal Projection ( $`E_8 \to E_6 \to F_4 \to D_4`$ ):**
    * The subgroup branching and diagram-folding chain $`E_8 \to E_6 \to F_4 \to D_4 `$ is a well-established mathematical structure in Lie and Coxeter theory. Rather than invoking artificial continuous potentials to drive symmetry breaking, our model drives this refolding purely through **orthogonal projection ( $` P_1 + P_2 = 1 `$ ) and structural apoptosis**: stripped of the surrounding $` \tilde{E}_8 `$ lattice support, the isolated $` E_8 `$ unit immediately sheds excess degrees of freedom ($` P_2 `$) and refolds into stable lower-rank principal ideals ($` F_4 `$ 24-cell core and $` D_4 `$ triality fermion generations) within a few high-rate $` C_n`$ ticks.
 
-* **高エネルギー励起と下位折り畳みの必然性： ** 加速器で極限のフレームレート $`\nu `$ （ $` E = h\nu `$ ）を一点に集中させると、平時は静まり返っている $` \tilde{E}_8 `$ 結晶グリッドの結合が局所的に破壊され、**単一の $` E_8 `$ ユニット（ヒッグス粒子）** が格子網から弾き出されます。周囲の格子による支えを失った孤立 $` E_8 `$ ユニットは過剰な自由度を抱えているため、直交射影 ( $` P_1 + P_2 = 1 `$ ) による構造的アポトーシスが即座に作動し、現代代数で確立されたコクセター図形折り畳み経路（ $` E_8 \to E_6 \to F_4 \to D_4`$ ）に沿って下位の安定な単項イデアル（標準模型の粒子群）へと一瞬で再折り畳みされます。
+*  **高エネルギー励起と下位折り畳みの必然性：**  加速器で極限のフレームレート $`\nu `$ （ $` E = h\nu `$ ）を一点に集中させると、平時は静まり返っている $` \tilde{E}_8 `$ 結晶グリッドの結合が局所的に破壊され、**単一の $` E_8 `$ ユニット（ヒッグス粒子）** が格子網から弾き出されます。周囲の格子による支えを失った孤立 $` E_8 `$ ユニットは過剰な自由度を抱えているため、直交射影 ( $` P_1 + P_2 = 1 `$ ) による構造的アポトーシスが即座に作動し、現代代数で確立されたコクセター図形折り畳み経路（ $` E_8 \to E_6 \to F_4 \to D_4`$ ）に沿って下位の安定な単項イデアル（標準模型の粒子群）へと一瞬で再折り畳みされます。
 
 ---
 
 ## 3. Why Gravity Needs No Graviton or Propagators / なぜ重力子も伝達子も不要なのか
 
-Because **this framework does not place a continuous spacetime metric at its foundation ** and sets aside virtual force-carrying propagators,**no graviton is needed**:
+Because  **this framework does not place a continuous spacetime metric at its foundation**  and sets aside virtual force-carrying propagators,**no graviton is needed**:
 
-* **Equivalence Principle as a Single Operation: ** The exact same lattice point (Zero-Seat) that locks a state to produce inertial mass (**Higgs Lock**) simultaneously serves as the geometric center toward which orthogonal projection ( $`P_1 + P_2 = 1`$) condenses surrounding phase configurations at every discrete frame tick.
+* **Equivalence Principle as a Single Operation:** The exact same lattice point (Zero-Seat) that locks a state to produce inertial mass (**Higgs Lock**) simultaneously serves as the geometric center toward which orthogonal projection ( $`P_1 + P_2 = 1`$) condenses surrounding phase configurations at every discrete frame tick.
 * **Geometry of Frame Updates, Not Particle Exchange:** Gravity is not a force transmitted by virtual particles flying across space; it is the global frame-update rule that rounds spatial phase coordinates inward toward Zero-Seats across sequential $`C_n `$ ticks. Inertial mass and gravitational attraction are two sides of the identical $` \tilde{E}_8`$ projection mechanism.
 
-* **重力子・伝達子が不要である理由： ** 本モデルでは**連続空間の計量（metric）を基礎に置いていない ** ため、計量場の揺らぎを媒介する仮想粒子（重力子）や、空間を飛んで力を伝える伝達子（プロパゲーター）を仮定する必要そのものがありません。ヒッグスロックによって慣性質量を生み出した $`\tilde{E}_8 `$ の格子点（ゼロ席）は、同時に毎コマの直交射影 ( $` P_1 + P_2 = 1`$ ) によって周囲の位相配置を内側に折り畳む中心アンカーとして機能します。つまり**慣性質量（ヒッグスロック）と重力（ゼロ席への直交射影勾配）は同一の格子丸め込み操作の表裏** であり、仮想粒子の交換ではなくフレーム全体の座標更新ルールそのものが重力です。
+* **重力子・伝達子が不要である理由：** 本モデルでは **連続空間の計量（metric）を基礎に置いていない** ため、計量場の揺らぎを媒介する仮想粒子（重力子）や、空間を飛んで力を伝える伝達子（プロパゲーター）を仮定する必要そのものがありません。ヒッグスロックによって慣性質量を生み出した $`\tilde{E}_8 `$ の格子点（ゼロ席）は、同時に毎コマの直交射影 ( $` P_1 + P_2 = 1`$ ) によって周囲の位相配置を内側に折り畳む中心アンカーとして機能します。つまり**慣性質量（ヒッグスロック）と重力（ゼロ席への直交射影勾配）は同一の格子丸め込み操作の表裏** であり、仮想粒子の交換ではなくフレーム全体の座標更新ルールそのものが重力です。
 
 ---
 
@@ -89,13 +90,13 @@ Not all modes from $`E_8 `$ pass through the crystalline $` \tilde{E}_8 `$ Higgs
 
 | Pathway / 折り畳み経路 | Symmetry & Scaling / 対称性と比率 | Interaction with $`\tilde{E}_8`$ Higgs Field / ヒッグス場との関わり | 3D Projected Curvature / 3次元射影後の曲率 |
 | :--- | :--- | :--- | :--- |
-| **Crystalline Route ** <br> $`E_8 \to \tilde{E}_8 \to F_4 / D_4`$ | 2-, 3-, 4-, 6-fold crystallographic ( $` 1, \sqrt{2}, \sqrt{3}`$) |**Higgs-Locked: ** Captured by periodic Zero-Seats; acquires mass. | $` K > 0`$**(Local Matter):** Condensed stars, planets, and bound particles. |
-| **Non-Crystallographic Bypass ** <br> $`E_8 \to H_4 \to \text{3D Projection}`$ | 5-fold icosahedral ( $` \phi = \frac{1+\sqrt{5}}{2}`$) |**Higgs-Free Bypass: ** Cannot form a periodic lattice; bypasses mass lock. | $` K < 0`$**(Hyperbolic Expansion):** Open expanding cosmos and filament networks. |
+|**Crystalline Route**  <br> $`E_8 \to \tilde{E}_8 \to F_4 / D_4`$ | 2-, 3-, 4-, 6-fold crystallographic ( $` 1, \sqrt{2}, \sqrt{3}`$) | **Higgs-Locked:** Captured by periodic Zero-Seats; acquires mass. | $` K > 0`$**(Local Matter):** Condensed stars, planets, and bound particles. |
+|**Non-Crystallographic Bypass** <br> $`E_8 \to H_4 \to \text{3D Projection}`$ | 5-fold icosahedral ( $` \phi = \frac{1+\sqrt{5}}{2}`$) | **Higgs-Free Bypass:** Cannot form a periodic lattice; bypasses mass lock. | $` K < 0`$**(Hyperbolic Expansion):** Open expanding cosmos and filament networks. |
 
 * **Why $`H_4 `$ Bypasses Mass:** By the crystallographic restriction theorem, 5-fold symmetry ($` \phi `$) cannot tile space periodically. Bypassing $` \tilde{E}_8 `$ directly into $` H_4 `$ (the 600-cell) avoids Zero-Seat lattice locking, allowing massless golden-ratio scaling ($` \phi^k`$) to propagate freely.
 * **Why 3D Projection of $`H_4 `$ Yields $` K < 0 `$ :** Projecting 4D $` H_4 `$ icosahedral symmetry ($` H_3 `$) into 3D space produces angular deficits (gaps when packing dodecahedra/icosahedra) and exponential volume growth ($` \sim \phi^r `$), while the double icosahedral group $` 2I \subset SU(2) `$ projects onto $` PSL(2, \mathbb{C}) `$, the isometry group of 3D hyperbolic space $` \mathbb{H}^3 `$ ($` K < 0`$).
 
-* **結晶ルートと $`H_4 `$ バイパスルートの二分構造： ** 結晶学の制限により、5回対称（黄金比 $` \phi `$ ）を持つ $` E_8 \to H_4 `$ ルートは空間を周期的に敷き詰める格子を作れないため、 $` \tilde{E}_8 `$ （ヒッグス場）の格子ロックをすり抜けて質量ゼロのまま通過します。さらに $` H_4 `$（正600胞体）の二十面体対称性を3次元空間へ射影すると、多面体充填の負の過剰角（隙間）と $` \phi^k `$ の指数関数的拡大、および双曲空間 $` \mathbb{H}^3 `$ の等長変換群 $` PSL(2, \mathbb{C}) `$ への射影によって、**負曲率（ $` K < 0`$ ）の開いた膨張宇宙** を展開します。
+* **結晶ルートと $`H_4 `$ バイパスルートの二分構造：** 結晶学の制限により、5回対称（黄金比 $` \phi `$ ）を持つ $` E_8 \to H_4 `$ ルートは空間を周期的に敷き詰める格子を作れないため、 $` \tilde{E}_8 `$ （ヒッグス場）の格子ロックをすり抜けて質量ゼロのまま通過します。さらに $` H_4 `$（正600胞体）の二十面体対称性を3次元空間へ射影すると、多面体充填の負の過剰角（隙間）と $` \phi^k `$ の指数関数的拡大、および双曲空間 $` \mathbb{H}^3 `$ の等長変換群 $` PSL(2, \mathbb{C}) `$ への射影によって、**負曲率（ $` K < 0`$ ）の開いた膨張宇宙** を展開します。
 
 ---
 
